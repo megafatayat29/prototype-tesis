@@ -1,0 +1,69 @@
+no,rest_area,ruas_tol,skor_mcda_update,arah,chainage_km,unit_tambahan,n_tambah_puncak,n_tambah_normal,lam_puncak_hari,urgensi,kelayakan_median,kelayakan_jenks,rank_ahp,sel_median,sel_jenks,berubah
+48,Rest Area KM 538A Tol Solo – Ngawi,Solo - Ngawi,0.6151028346239571,NAIK,547.62,DC_60kW_portabel,8.0,3.0,76.3,Gap harian,Tinggi,Tinggi,30,P1 Permanen,P1 Permanen,False
+43,Rest Area KM 456B Tol Semarang – Solo,Semarang - Solo,0.6472155410783323,TURUN,466.29,DC_60kW_portabel,7.0,3.0,68.11,Gap harian,Tinggi,Tinggi,21,P1 Permanen,P1 Permanen,False
+45,Rest Area KM 487B Tol Semarang – Solo,Semarang - Solo,0.6223828971057718,TURUN,497.61,DC_60kW_portabel,6.0,2.0,65.03,Gap harian,Tinggi,Tinggi,27,P1 Permanen,P1 Permanen,False
+47,Rest Area KM 519B Tol Solo – Ngawi,Solo - Ngawi,0.6761620161874621,TURUN,530.16,DC_60kW_portabel,4.0,1.0,59.98,Gap harian,Tinggi,Tinggi,18,P1 Permanen,P1 Permanen,False
+30,Rest Area KM 282B Tol Pejagan – Pemalang,Pejagan - Pemalang,0.6217316469428333,TURUN,280.6,DC_60kW_portabel,1.0,1.0,5.16,Gap harian,Tinggi,Tinggi,28,P1 Permanen,P1 Permanen,False
+39,Rest Area KM 424B Tol Semarang,"Semarang Seksi A,B,C",0.4425041624368102,TURUN,421.63,DC_60kW_portabel,3.0,2.0,28.11,Gap harian,Rendah,Rendah,65,P2 Permanen + PV/upgrade jaringan,P2 Permanen + PV/upgrade jaringan,False
+46,Rest Area KM 519A Tol Solo – Ngawi,Solo - Ngawi,0.6767941642813428,NAIK,530.16,DC_60kW_portabel,2.0,0.0,20.63,Gap puncak saja,Tinggi,Tinggi,17,P3 Portabel,P3 Portabel,False
+54,Rest Area KM 626A Tol Ngawi – Kertasono,Ngawi - Kertosono,0.6153410066660534,NAIK,637.16,DC_60kW_portabel,2.0,0.0,42.89,Gap puncak saja,Tinggi,Tinggi,29,P3 Portabel,P3 Portabel,False
+61,Rest Area KM 726B Tol Surabaya – Mojokerto,Surabaya - Mojokerto,0.7918278251543817,TURUN,735.96,DC_60kW_portabel,1.0,0.0,16.61,Gap puncak saja,Tinggi,Tinggi,3,P3 Portabel,P3 Portabel,False
+11,Rest Area KM 42B Tol Jakarta – Cikampek,Jakarta - Cikampek,0.6307176374512058,TURUN,40.63,DC_60kW_portabel,1.0,0.0,14.07,Gap puncak saja,Tinggi,Tinggi,24,P3 Portabel,P3 Portabel,False
+49,Rest Area KM 538B Tol Solo – Ngawi,Solo - Ngawi,0.6291699402517681,TURUN,548.92,DC_60kW_portabel,1.0,0.0,10.27,Gap puncak saja,Tinggi,Tinggi,25,P3 Portabel,P3 Portabel,False
+44,Rest Area KM 487A Tol Semarang – Solo,Semarang - Solo,0.6256043275158351,NAIK,497.52,DC_60kW_portabel,1.0,0.0,14.24,Gap puncak saja,Tinggi,Tinggi,26,P3 Portabel,P3 Portabel,False
+31,Rest Area KM 287A Tol Pejagan – Pemalang,Pejagan - Pemalang,0.6146303487443963,NAIK,285.42,DC_60kW_portabel,1.0,0.0,13.5,Gap puncak saja,Tinggi,Tinggi,31,P3 Portabel,P3 Portabel,False
+55,Rest Area KM 626B Tol Ngawi – Kertasono,Ngawi - Kertosono,0.6110921767820531,TURUN,637.19,DC_60kW_portabel,1.0,0.0,25.39,Gap puncak saja,Tinggi,Tinggi,32,P3 Portabel,P3 Portabel,False
+58,Rest Area Km 695A Tol Jombang-Mojokerto,Kertosono - Mojokerto,0.5935732724650664,NAIK,705.04,DC_60kW_portabel,1.0,0.0,12.16,Gap puncak saja,Tinggi,Rendah,34,P3 Portabel,P4 Portabel,True
+38,Rest Area KM 391A Tol Semarang – Batang,Semarang - Batang,0.529192837552765,NAIK,389.29,DC_60kW_portabel,1.0,0.0,19.23,Gap puncak saja,Rendah,Rendah,50,P4 Portabel,P4 Portabel,False
+53,Rest Area KM 597B Tol Ngawi – Kertasono,Ngawi - Kertosono,0.5282969965291111,TURUN,608.29,DC_60kW_portabel,1.0,0.0,13.27,Gap puncak saja,Rendah,Rendah,51,P4 Portabel,P4 Portabel,False
+20,Rest Area KM 130B Tol Cikopo – Palimanan,Cikampek - Palimanan,0.4804084785535124,TURUN,128.51,DC_60kW_portabel,1.0,0.0,13.7,Gap puncak saja,Rendah,Rendah,63,P4 Portabel,P4 Portabel,False
+63,Rest Area KM 753B Tol Surabaya – Gempol,Surabaya - Gempol,0.8060527312636535,TURUN,763.38,DC_60kW_portabel,0.0,0.0,0.06,Tanpa gap,Tinggi,Tinggi,1,Cadangan ekspansi,Cadangan ekspansi,False
+62,Rest Area KM 754A Tol Surabaya – Gempol,Surabaya - Gempol,0.8011361173296473,NAIK,764.24,DC_60kW_portabel,0.0,0.0,8.05,Tanpa gap,Tinggi,Tinggi,2,Cadangan ekspansi,Cadangan ekspansi,False
+60,Rest Area KM 725A Tol Surabaya – Mojokerto,Surabaya - Mojokerto,0.7799693810025907,NAIK,735.01,DC_60kW_portabel,0.0,0.0,17.72,Tanpa gap,Tinggi,Tinggi,4,Cadangan ekspansi,Cadangan ekspansi,False
+14,Rest Area KM 62B Tol Jakarta – Cikampek,Jakarta - Cikampek,0.7613278087425194,TURUN,60.05,DC_60kW_portabel,0.0,0.0,23.08,Tanpa gap,Tinggi,Tinggi,6,Cadangan ekspansi,Cadangan ekspansi,False
+12,Rest Area KM 57A Tol Jakarta – Cikampek,Jakarta - Cikampek,0.7495148610280169,NAIK,55.48,DC_60kW_portabel,0.0,0.0,0.0,Tanpa gap,Tinggi,Tinggi,8,Cadangan ekspansi,Cadangan ekspansi,False
+8,Rest Area KM 19B Tol Jakarta – Cikampek,Jakarta - Cikampek,0.74788916654277,TURUN,17.34,DC_60kW_portabel,0.0,0.0,5.65,Tanpa gap,Tinggi,Tinggi,9,Cadangan ekspansi,Cadangan ekspansi,False
+50,Rest Area KM 575A Tol Solo – Ngawi,Solo - Ngawi,0.7153807267437533,NAIK,586.07,DC_60kW_portabel,0.0,0.0,41.34,Tanpa gap,Tinggi,Tinggi,12,Cadangan ekspansi,Cadangan ekspansi,False
+51,Rest Area KM 575B Tol Solo – Ngawi,Solo - Ngawi,0.7096350571042735,TURUN,586.16,DC_60kW_portabel,0.0,0.0,12.55,Tanpa gap,Tinggi,Tinggi,13,Cadangan ekspansi,Cadangan ekspansi,False
+65,Rest Area KM 792 B Tol Gempol – Pasuruan,Gempol - Pasuruan,0.7036156892384843,TURUN,803.23,DC_60kW_portabel,0.0,0.0,0.0,Tanpa gap,Tinggi,Tinggi,14,Cadangan ekspansi,Cadangan ekspansi,False
+64,Rest Area Km 792A Tol Gempol – Pasuruan,Gempol - Pasuruan,0.699089650280092,NAIK,803.15,DC_60kW_portabel,0.0,0.0,1.0,Tanpa gap,Tinggi,Tinggi,15,Cadangan ekspansi,Cadangan ekspansi,False
+9,Rest Area KM 6B Tol Jakarta – Cikampek,Jakarta - Cikampek,0.6799779240436061,TURUN,4.45,DC_60kW_portabel,0.0,0.0,0.14,Tanpa gap,Tinggi,Tinggi,16,Cadangan ekspansi,Cadangan ekspansi,False
+42,Rest Area KM 456A Tol Semarang – Solo,Semarang - Solo,0.6511189668347074,NAIK,466.32,DC_60kW_portabel,0.0,0.0,10.07,Tanpa gap,Tinggi,Tinggi,19,Cadangan ekspansi,Cadangan ekspansi,False
+66,Rest Area KM 819A Tol Pasuruan – Probolinggo,Pasuruan - Probolinggo,0.6342700566763886,NAIK,830.2,DC_60kW_portabel,0.0,0.0,0.0,Tanpa gap,Tinggi,Tinggi,22,Cadangan ekspansi,Cadangan ekspansi,False
+36,Rest Area KM 379A Tol Semarang – Batang,Semarang - Batang,0.5971759824992603,NAIK,376.77,DC_60kW_portabel,0.0,0.0,6.36,Tanpa gap,Tinggi,Rendah,33,Cadangan ekspansi,Tidak diprioritaskan,True
+21,Rest Area KM 166A Tol Cikopo – Palimanan,Cikampek - Palimanan,0.5856962501689847,NAIK,164.52,DC_60kW_portabel,0.0,0.0,35.38,Tanpa gap,Rendah,Rendah,36,Tidak diprioritaskan,Tidak diprioritaskan,False
+28,Rest Area KM 260B Tol Pejagan – Pemalang,Pejagan - Pemalang,0.5849607689681044,TURUN,257.86,DC_60kW_portabel,0.0,0.0,8.5,Tanpa gap,Rendah,Rendah,37,Tidak diprioritaskan,Tidak diprioritaskan,False
+22,Rest Area KM 164B Tol Cikopo – Palimanan,Cikampek - Palimanan,0.5785938934615791,TURUN,162.6,DC_60kW_portabel,0.0,0.0,6.51,Tanpa gap,Rendah,Rendah,38,Tidak diprioritaskan,Tidak diprioritaskan,False
+34,Rest Area KM 319B Tol Pemalang – Batang,Pemalang - Batang,0.5594906748140739,TURUN,316.89,DC_60kW_portabel,0.0,0.0,18.18,Tanpa gap,Rendah,Rendah,39,Tidak diprioritaskan,Tidak diprioritaskan,False
+32,Rest Area KM 294B Tol Pejagan – Pemalang,Pejagan - Pemalang,0.5432840137908976,TURUN,291.86,DC_60kW_portabel,0.0,0.0,4.62,Tanpa gap,Rendah,Rendah,40,Tidak diprioritaskan,Tidak diprioritaskan,False
+26,Rest Area KM 229B Tol Kanci – Pejagan,Kanci - Pejagan,0.5424969525414269,TURUN,226.8,DC_60kW_portabel,0.0,0.0,5.85,Tanpa gap,Rendah,Rendah,42,Tidak diprioritaskan,Tidak diprioritaskan,False
+25,Rest Area KM 228A Tol Kanci – Pejagan,Kanci - Pejagan,0.5406580054912645,NAIK,226.26,DC_60kW_portabel,0.0,0.0,20.14,Tanpa gap,Rendah,Rendah,43,Tidak diprioritaskan,Tidak diprioritaskan,False
+68,Rest Area KM 833A Tol Pasuruan – Probolinggo,Pasuruan - Probolinggo,0.5397985980486805,NAIK,843.63,DC_60kW_portabel,0.0,0.0,0.09,Tanpa gap,Rendah,Rendah,44,Tidak diprioritaskan,Tidak diprioritaskan,False
+29,Rest Area KM 275A Tol Pejagan – Pemalang,Pejagan - Pemalang,0.5323111220158273,NAIK,273.39,DC_60kW_portabel,0.0,0.0,7.22,Tanpa gap,Rendah,Rendah,48,Tidak diprioritaskan,Tidak diprioritaskan,False
+52,Rest Area KM 597A Tol Ngawi – Kertasono,Ngawi - Kertosono,0.5301835495593795,NAIK,608.11,DC_60kW_portabel,0.0,0.0,54.21,Tanpa gap,Rendah,Rendah,49,Tidak diprioritaskan,Tidak diprioritaskan,False
+33,Rest Area KM 338A Tol Pemalang – Batang,Pemalang - Batang,0.5269946392565109,NAIK,336.67,DC_60kW_portabel,0.0,0.0,15.07,Tanpa gap,Rendah,Rendah,52,Tidak diprioritaskan,Tidak diprioritaskan,False
+17,Rest Area KM 102A Tol Cikopo – Palimanan,Cikampek - Palimanan,0.5177721554608562,NAIK,100.67,DC_60kW_portabel,0.0,0.0,4.45,Tanpa gap,Rendah,Rendah,53,Tidak diprioritaskan,Tidak diprioritaskan,False
+35,Rest Area KM 360B Tol Semarang – Batang,Semarang - Batang,0.5171253162548284,TURUN,358.93,DC_60kW_portabel,0.0,0.0,8.9,Tanpa gap,Rendah,Rendah,54,Tidak diprioritaskan,Tidak diprioritaskan,False
+15,Rest Area KM 86A Tol Cikopo – Palimanan,Cikampek - Palimanan,0.516283912336964,NAIK,84.49,DC_60kW_portabel,0.0,0.0,0.0,Tanpa gap,Rendah,Rendah,56,Tidak diprioritaskan,Tidak diprioritaskan,False
+27,Rest Area KM 252A Tol Pejagan – Pemalang,Pejagan - Pemalang,0.5154886892003891,NAIK,250.35,DC_60kW_portabel,0.0,0.0,5.16,Tanpa gap,Rendah,Rendah,57,Tidak diprioritaskan,Tidak diprioritaskan,False
+40,Rest Area KM 429A Tol Semarang – Solo,Semarang - Solo,0.4934224726478183,NAIK,438.92,DC_60kW_portabel,0.0,0.0,11.38,Tanpa gap,Rendah,Rendah,60,Tidak diprioritaskan,Tidak diprioritaskan,False
+19,Rest Area KM 130A Tol Cikopo – Palimanan,Cikampek - Palimanan,0.4815411220519522,NAIK,128.44,DC_60kW_portabel,0.0,0.0,28.36,Tanpa gap,Rendah,Rendah,62,Tidak diprioritaskan,Tidak diprioritaskan,False
+23,Rest Area KM 207A Tol Palimanan – Kanci,Palimanan - Kanci,0.4179110449114852,NAIK,205.99,DC_60kW_portabel,0.0,0.0,15.95,Tanpa gap,Rendah,Rendah,66,Tidak diprioritaskan,Tidak diprioritaskan,False
+24,Rest Area KM 208B Tol Palimanan – Kanci,Palimanan - Kanci,0.3962891494699135,TURUN,206.53,DC_60kW_portabel,0.0,0.0,24.2,Tanpa gap,Rendah,Rendah,68,Tidak diprioritaskan,Tidak diprioritaskan,False
+2,Rest Area Km 14B Tol Jakarta – Tangerang,Jakarta - Tangerang,0.7700564546473314,,,,,,,Tidak dimodelkan (tanpa SPKLU existing),Tinggi,Tinggi,5,Di luar matriks,Di luar matriks,False
+1,"Rest Area Km 13,5A Tol Jakarta – Tangerang",Jakarta - Tangerang,0.750112836428251,,,,,,,Tidak dimodelkan (tanpa SPKLU existing),Tinggi,Tinggi,7,Di luar matriks,Di luar matriks,False
+7,Rest Area KM 19A Tol Jakarta – Cikampek,Jakarta - Cikampek,0.7368921714842894,,,,,,,Tidak dimodelkan (tanpa SPKLU existing),Tinggi,Tinggi,10,Di luar matriks,Di luar matriks,False
+10,Rest Area KM 39A Tol Jakarta – Cikampek,Jakarta - Cikampek,0.726089222370743,,,,,,,Tidak dimodelkan (tanpa SPKLU existing),Tinggi,Tinggi,11,Di luar matriks,Di luar matriks,False
+13,Rest Area KM 52B Tol Jakarta – Cikampek,Jakarta - Cikampek,0.6477578344028838,,,,,,,Tidak dimodelkan (tanpa SPKLU existing),Tinggi,Tinggi,20,Di luar matriks,Di luar matriks,False
+67,Rest Area KM 819B Tol Pasuruan – Probolinggo,Pasuruan - Probolinggo,0.630750362014833,,,,,,,Tidak dimodelkan (tanpa SPKLU existing),Tinggi,Tinggi,23,Di luar matriks,Di luar matriks,False
+59,Rest Area Km 695B Tol Jombang – Mojokerto,Kertosono - Mojokerto,0.5878106536599819,,,,,,,Tidak dimodelkan (tanpa SPKLU existing),Rendah,Rendah,35,Di luar matriks,Di luar matriks,False
+69,Rest Area KM 833B Tol Pasuruan – Probolinggo,Pasuruan - Probolinggo,0.543029487154919,,,,,,,Tidak dimodelkan (tanpa SPKLU existing),Rendah,Rendah,41,Di luar matriks,Di luar matriks,False
+57,Rest Area KM 678B Tol Kertasono – Mojokerto,Kertosono - Mojokerto,0.5364941562822522,,,,,,,Tidak dimodelkan (tanpa SPKLU existing),Rendah,Rendah,45,Di luar matriks,Di luar matriks,False
+70,Rest Area KM 844A Tol Pasuruan – Probolinggo,Pasuruan - Probolinggo,0.5338721064015245,,,,,,,Tidak dimodelkan (tanpa SPKLU existing),Rendah,Rendah,46,Di luar matriks,Di luar matriks,False
+56,Rest Area KM 678A Tol Kertasono – Mojokerto,Kertosono - Mojokerto,0.5324699119501703,,,,,,,Tidak dimodelkan (tanpa SPKLU existing),Rendah,Rendah,47,Di luar matriks,Di luar matriks,False
+5,Rest Area Km 68A Tol Jakarta – Merak,Tangerang - Merak,0.5169426960345881,,,,,,,Tidak dimodelkan (tanpa SPKLU existing),Rendah,Rendah,55,Di luar matriks,Di luar matriks,False
+16,Rest Area KM 86B Tol Cikopo – Palimanan,Cikampek - Palimanan,0.5143268613644861,,,,,,,Tidak dimodelkan (tanpa SPKLU existing),Rendah,Rendah,58,Di luar matriks,Di luar matriks,False
+6,Rest Area Km 68B Tol Jakarta – Merak,Tangerang - Merak,0.5107428596544576,,,,,,,Tidak dimodelkan (tanpa SPKLU existing),Rendah,Rendah,59,Di luar matriks,Di luar matriks,False
+3,Rest Area Km 43A Tol Jakarta – Merak,Tangerang - Merak,0.4880234222426454,,,,,,,Tidak dimodelkan (tanpa SPKLU existing),Rendah,Rendah,61,Di luar matriks,Di luar matriks,False
+4,Rest Area Km 45B Tol Jakarta – Merak,Tangerang - Merak,0.4795880176613816,,,,,,,Tidak dimodelkan (tanpa SPKLU existing),Rendah,Rendah,64,Di luar matriks,Di luar matriks,False
+41,Rest Area KM 429B Tol Semarang – Solo,Semarang - Solo,0.4030856232098246,,,,,,,Tidak dimodelkan (tanpa SPKLU existing),Rendah,Rendah,67,Di luar matriks,Di luar matriks,False

@@ -1,0 +1,30 @@
+skenario_pangsa,lapisan,no,rest_area,arah,sel,jenis_gap,unit_tambahan_puncak,dsoc,ev_per_hari_normal,energi_kwh_hari,ghi_kwh_m2_tahun,yield_kwh_kwp_hari,kwp_f30,luas_m2_f30,kwp_f100,luas_m2_f100
+0.014,1,48,Rest Area KM 538A Tol Solo – Ngawi,NAIK,P1,Volume + kualitas,6.0,0.42,58.1,1431.0,1878.06,4.01,107.0,590.0,356.0,1960.0
+0.014,1,43,Rest Area KM 456B Tol Semarang – Solo,TURUN,P1,Volume + kualitas,5.0,0.44,51.8,1338.0,1810.43,3.87,104.0,570.0,346.0,1900.0
+0.014,1,45,Rest Area KM 487B Tol Semarang – Solo,TURUN,P1,Volume,4.0,0.44,49.5,1294.0,1855.17,3.96,98.0,540.0,326.0,1790.0
+0.014,1,47,Rest Area KM 519B Tol Solo – Ngawi,TURUN,P1,Volume + kualitas,3.0,0.43,45.6,1168.0,1834.93,3.92,89.0,490.0,298.0,1640.0
+0.014,1,30,Rest Area KM 282B Tol Pejagan – Pemalang,TURUN,P1,Kualitas charger,1.0,0.46,2.6,71.0,1857.96,3.97,5.0,30.0,18.0,100.0
+0.014,1,20,Rest Area KM 130B Tol Cikopo – Palimanan,TURUN,P2,Volume + kualitas,4.0,0.35,41.0,850.0,1826.22,3.9,65.0,360.0,218.0,1200.0
+0.014,1,39,Rest Area KM 424B Tol Semarang,TURUN,P2,Volume,3.0,0.44,26.9,694.0,1798.16,3.84,54.0,300.0,181.0,990.0
+0.014,1,54,Rest Area KM 626A Tol Ngawi – Kertasono,NAIK,P3,Volume,1.0,0.4,32.6,765.0,1816.09,3.88,59.0,330.0,197.0,1080.0
+0.014,1,46,Rest Area KM 519A Tol Solo – Ngawi,NAIK,P3,Volume,1.0,0.47,15.7,430.0,1834.93,3.92,33.0,180.0,110.0,600.0
+0.014,1,31,Rest Area KM 287A Tol Pejagan – Pemalang,NAIK,P3,Kualitas charger,1.0,0.41,10.3,246.0,1857.93,3.97,19.0,100.0,62.0,340.0
+0.014,1,58,Rest Area Km 695A Tol Jombang-Mojokerto,NAIK,P3,Volume,1.0,0.44,9.2,237.0,1896.34,4.05,18.0,100.0,59.0,320.0
+0.014,1,49,Rest Area KM 538B Tol Solo – Ngawi,TURUN,P3,Kualitas charger,1.0,0.45,7.8,209.0,1878.06,4.01,16.0,90.0,52.0,290.0
+0.014,1,61,Rest Area KM 726B Tol Surabaya – Mojokerto,TURUN,P3,Kualitas charger,1.0,0.21,12.6,156.0,1910.35,4.08,11.0,60.0,38.0,210.0
+0.014,1,38,Rest Area KM 391A Tol Semarang – Batang,NAIK,P4,Kualitas charger,1.0,0.4,14.6,345.0,1863.82,3.98,26.0,140.0,87.0,480.0
+0.014,2,13,Rest Area KM 52B Tol Jakarta – Cikampek,TURUN,K1,Kandidat baru,2.0,0.49,7.2,209.0,1876.98,4.01,16.0,90.0,52.0,290.0
+0.014,2,16,Rest Area KM 86B Tol Cikopo – Palimanan,TURUN,K2,Kandidat baru,3.0,0.46,17.9,486.0,1894.73,4.05,36.0,200.0,120.0,660.0
+0.014,2,41,Rest Area KM 429B Tol Semarang – Solo,TURUN,K2,Kandidat baru,3.0,0.48,14.7,414.0,1768.18,3.78,33.0,180.0,110.0,600.0
+0.014,2,57,Rest Area KM 678B Tol Kertasono – Mojokerto,TURUN,K2,Kandidat baru,2.0,0.38,10.9,245.0,1822.44,3.89,19.0,100.0,63.0,350.0
+0.014,2,59,Rest Area Km 695B Tol Jombang – Mojokerto,TURUN,K2,Kandidat baru,2.0,0.33,12.2,236.0,1896.34,4.05,18.0,100.0,58.0,320.0
+0.014,2,56,Rest Area KM 678A Tol Kertasono – Mojokerto,NAIK,K2,Kandidat baru,1.0,0.47,3.8,106.0,1822.44,3.89,8.0,40.0,27.0,150.0
+0.0035,1,48,Rest Area KM 538A Tol Solo – Ngawi,NAIK,P1,Volume,1.0,0.42,14.5,358.0,1878.06,4.01,27.0,150.0,89.0,490.0
+0.0035,1,39,Rest Area KM 424B Tol Semarang,TURUN,P2,Volume,1.0,0.44,6.7,174.0,1798.16,3.84,14.0,70.0,45.0,250.0
+0.0035,1,43,Rest Area KM 456B Tol Semarang – Solo,TURUN,P3,Kualitas charger,1.0,0.44,13.0,335.0,1810.43,3.87,26.0,140.0,86.0,480.0
+0.0035,2,13,Rest Area KM 52B Tol Jakarta – Cikampek,TURUN,K1,Kandidat baru,1.0,0.49,1.8,52.0,1876.98,4.01,4.0,20.0,13.0,70.0
+0.0035,2,16,Rest Area KM 86B Tol Cikopo – Palimanan,TURUN,K2,Kandidat baru,2.0,0.46,4.5,122.0,1894.73,4.05,9.0,50.0,30.0,170.0
+0.0035,2,41,Rest Area KM 429B Tol Semarang – Solo,TURUN,K2,Kandidat baru,1.0,0.48,3.7,104.0,1768.18,3.78,8.0,50.0,27.0,150.0
+0.0035,2,57,Rest Area KM 678B Tol Kertasono – Mojokerto,TURUN,K2,Kandidat baru,1.0,0.38,2.7,61.0,1822.44,3.89,5.0,30.0,16.0,90.0
+0.0035,2,59,Rest Area Km 695B Tol Jombang – Mojokerto,TURUN,K2,Kandidat baru,1.0,0.33,3.1,59.0,1896.34,4.05,4.0,20.0,15.0,80.0
+0.0035,2,56,Rest Area KM 678A Tol Kertasono – Mojokerto,NAIK,K2,Kandidat baru,1.0,0.47,1.0,26.0,1822.44,3.89,2.0,10.0,7.0,40.0

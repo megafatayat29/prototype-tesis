@@ -1,0 +1,8 @@
+no,rest_area,arah,chainage_km,skor_mcda_update,rank_ahp,kelayakan_median,kelayakan_jenks,ada_demand_hipotetis,lam_puncak_hari,unit_dibutuhkan_puncak,unit_dibutuhkan_normal,perubahan_unit_di_stasiun_existing,jarak_maks_sebelum_km,jarak_maks_sesudah_km,penurunan_jarak_km,sel_median,sel_jenks
+13,Rest Area KM 52B Tol Jakarta – Cikampek,TURUN,49.7,0.6477578344028838,20,Tinggi,Tinggi,True,9.5,2,2,0,98.8,98.8,0.0,K1 Prioritas bangun (demand + kelayakan Tinggi),K1 Prioritas bangun (demand + kelayakan Tinggi)
+57,Rest Area KM 678B Tol Kertasono – Mojokerto,TURUN,688.5,0.5364941562822522,45,Rendah,Rendah,True,14.38,2,2,-1,98.8,51.3,47.4,"K2 Pertimbangkan (demand, kelayakan Rendah)","K2 Pertimbangkan (demand, kelayakan Rendah)"
+59,Rest Area Km 695B Tol Jombang – Mojokerto,TURUN,705.0,0.5878106536599819,35,Rendah,Rendah,True,16.04,2,2,0,98.8,67.8,30.9,"K2 Pertimbangkan (demand, kelayakan Rendah)","K2 Pertimbangkan (demand, kelayakan Rendah)"
+56,Rest Area KM 678A Tol Kertasono – Mojokerto,NAIK,688.6,0.5324699119501703,47,Rendah,Rendah,True,5.05,1,1,0,67.9,51.5,16.4,"K2 Pertimbangkan (demand, kelayakan Rendah)","K2 Pertimbangkan (demand, kelayakan Rendah)"
+16,Rest Area KM 86B Tol Cikopo – Palimanan,TURUN,84.4,0.5143268613644861,58,Rendah,Rendah,True,23.54,3,2,-2,98.8,98.8,0.0,"K2 Pertimbangkan (demand, kelayakan Rendah)","K2 Pertimbangkan (demand, kelayakan Rendah)"
+41,Rest Area KM 429B Tol Semarang – Solo,TURUN,438.9,0.4030856232098246,67,Rendah,Rendah,True,19.37,3,2,-2,98.8,98.8,0.0,"K2 Pertimbangkan (demand, kelayakan Rendah)","K2 Pertimbangkan (demand, kelayakan Rendah)"
+70,Rest Area KM 844A Tol Pasuruan – Probolinggo,NAIK,855.3,0.5338721064015245,46,Rendah,Rendah,False,0.0,0,0,0,67.9,67.9,0.0,K4 Tidak diprioritaskan,K4 Tidak diprioritaskan

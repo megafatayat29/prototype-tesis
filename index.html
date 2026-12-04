@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alat Bantu Keputusan SPKLU Trans Jawa</title>
+<link rel="stylesheet" href="vendor/maplibre-gl.css">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<header id="top">
+  <div class="brand">
+    <h1>SPKLU Trans Jawa</h1>
+    <span class="sub">Alat bantu keputusan penempatan dan kapasitas</span>
+  </div>
+  <div class="ctl">
+    <div class="seg" id="segPangsa" role="group" aria-label="Pangsa EV">
+      <button data-p="r140" title="Pangsa EV 1,4% (Okt 2026), dasar dan batas atas perencanaan">Pangsa 1,4%</button>
+      <button data-p="r035" title="Pangsa EV 0,35% (akhir 2024), batas bawah">Pangsa 0,35%</button>
+    </div>
+    <button id="btnDemo" class="demobtn noprint" type="button" aria-pressed="false" title="Alur demo 5 langkah. Navigasi: tombol panah kanan/kiri, Page Down/Up (clicker), Esc keluar">▶ Mode demo</button>
+    <a id="lnkProj" class="projlink" href="#/skenario/proyeksi" title="Skenario pangsa 3%, 5%, dan 8% (2028–2030)">Proyeksi 2030 →</a>
+    <label class="lens">Sudut pandang
+      <select id="selLens">
+        <option value="kebijakan">Pemangku kebijakan</option>
+        <option value="investor">Investor swasta</option>
+        <option value="operator">PLN dan pengelola tol</option>
+      </select>
+    </label>
+  </div>
+  <div id="banner">Hasil model berbasis skenario, bukan status real-time. Data SPKLU statis per <span id="bDate"></span> (petaspklu.id).</div>
+</header>
+<nav id="nav">
+  <a href="#/ringkasan" data-v="ringkasan">Ringkasan</a>
+  <a href="#/peta" data-v="peta">Peta koridor</a>
+  <a href="#/prioritas" data-v="prioritas">Prioritas</a>
+  <a href="#/lokasi" data-v="lokasi">Lembar lokasi</a>
+  <a href="#/skenario" data-v="skenario">Skenario</a>
+  <a href="#/uji" data-v="uji">Uji jangkauan</a>
+  <a href="#/metodologi" data-v="metodologi">Metodologi dan data</a>
+</nav>
+<div id="lensbar" class="noprint"></div>
+<main id="view" tabindex="-1"></main>
+<div id="demobar" class="noprint" hidden></div>
+<script src="vendor/maplibre-gl.js"></script>
+<script src="vendor/chart.umd.js"></script>
+<script src="data/datapack.js"></script>
+<script src="data/proyeksi.js"></script>
+<script src="data/land.js"></script>
+<script src="js/core.js"></script>
+<script src="js/v_ringkasan.js"></script>
+<script src="js/v_peta.js"></script>
+<script src="js/v_prioritas.js"></script>
+<script src="js/queue.js"></script>
+<script src="js/v_lokasi.js"></script>
+<script src="js/v_skenario.js"></script>
+<script src="js/sim.js"></script>
+<script src="js/v_uji.js"></script>
+<script src="js/v_metodologi.js"></script>
+<script>App.start();</script>
+</body>
+</html>
